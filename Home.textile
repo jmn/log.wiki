@@ -1,3 +1,4 @@
 Welcome to the log wiki!
 
 Standardnotes is like an up and coming Evernote replacement.
+"openvpn-install":https://github.com/Nyr/openvpn-install is a script to run a vpn.
